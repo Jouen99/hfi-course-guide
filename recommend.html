@@ -4,15 +4,16 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#ee7623" />
-    <title>HFI AP Recommender</title>
-    <script type="module" crossorigin src="./assets/recommender-CcGVUocG.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/theme-CYhraxLW.js">
-    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-4oJ9v6qk.js">
+    <title data-zh="选课推荐 · HFI Course Guide">HFI AP Recommender</title>
+    <script type="module" crossorigin src="./assets/recommender-CU4eWnRP.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/theme-BlWz6Akv.js">
+    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-DFnWG4WG.js">
     <link rel="modulepreload" crossorigin href="./assets/supabaseClient-D9S_1pUb.js">
     <link rel="modulepreload" crossorigin href="./assets/hfi-courses-DNy5XWoC.js">
-    <link rel="modulepreload" crossorigin href="./assets/surveyData-NcbpeNe6.js">
-    <link rel="modulepreload" crossorigin href="./assets/reviewFooter-LBUODdTz.js">
-    <link rel="stylesheet" crossorigin href="./assets/theme-CV2N88Na.css">
+    <link rel="modulepreload" crossorigin href="./assets/surveyData-DI7dJ0G9.js">
+    <link rel="modulepreload" crossorigin href="./assets/reviewFooter-C_898ctY.js">
+    <link rel="modulepreload" crossorigin href="./assets/interestQuiz-COLe2sfz.js">
+    <link rel="stylesheet" crossorigin href="./assets/theme-jVUontJD.css">
   
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" href="./icons/icon-192.png" />
@@ -40,21 +41,21 @@
     <div class="app">
       <header class="app-bar">
         <p class="app-name">HFI Course Guide</p>
-        <h1>AP Recommender</h1>
-        <p class="app-bar-subtitle">Tell us what you want to study in college, and we'll suggest HFI courses that fit.</p>
+        <h1 data-zh="AP 选课推荐">AP Recommender</h1>
+        <p class="app-bar-subtitle" data-zh="告诉我们你大学想读什么，我们推荐适合的 HFI 课程。">Tell us what you want to study in college, and we'll suggest HFI courses that fit.</p>
       </header>
       <main>
         <form id="recommender-form" class="quiz">
           <label class="quiz-question">
-            <span class="question-label">1. What do you want to study in college?</span>
+            <span class="question-label" data-zh="1. 你大学想读什么专业？">1. What do you want to study in college?</span>
             <select name="major" required>
-              <option value="">Choose a major…</option>
+              <option value="" data-zh="选择专业…">Choose a major…</option>
             </select>
           </label>
-          <a class="quiz-link" href="./quiz.html">Not sure yet? Take a quick interest quiz ›</a>
+          <a class="quiz-link" href="./quiz.html" data-zh="还不确定？做个兴趣小测试 ›">Not sure yet? Take a quick interest quiz ›</a>
 
           <fieldset class="quiz-question">
-            <legend class="question-label">2. What year are you in?</legend>
+            <legend class="question-label" data-zh="2. 你现在几年级？">2. What year are you in?</legend>
             <div class="choices">
               <label><input type="radio" name="year" value="Y9" required /> Y9</label>
               <label><input type="radio" name="year" value="Y10" /> Y10</label>
@@ -64,25 +65,25 @@
           </fieldset>
 
           <fieldset class="quiz-question">
-            <legend class="question-label">3. How much workload do you want?</legend>
+            <legend class="question-label" data-zh="3. 你想要多大的学习量？">3. How much workload do you want?</legend>
             <div class="choices choices-stacked">
               <label>
                 <input type="radio" name="workload" value="manageable" required />
-                Manageable — I care about keeping a high GPA
+                <span data-zh="轻松一点：我更在意保持高 GPA">Manageable — I care about keeping a high GPA</span>
               </label>
               <label>
                 <input type="radio" name="workload" value="challenging" />
-                Challenging — I want the hardest courses
+                <span data-zh="有挑战：我想上最难的课">Challenging — I want the hardest courses</span>
               </label>
             </div>
           </fieldset>
 
-          <button type="submit">Show my recommendations</button>
+          <button type="submit" data-zh="查看推荐">Show my recommendations</button>
         </form>
 
         <section id="recommendation-results" aria-live="polite"></section>
       </main>
-      <nav class="tab-bar" aria-label="Pages" data-current="recommender"></nav>
+      <nav class="tab-bar" aria-label="Pages" data-zh-label="页面" data-current="recommender"></nav>
     </div>
   </body>
 </html>

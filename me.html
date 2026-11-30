@@ -4,14 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#ee7623" />
-    <title>My Account · HFI Course Guide</title>
-    <script type="module" crossorigin src="./assets/me-lVBmGPq4.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/theme-CYhraxLW.js">
-    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-4oJ9v6qk.js">
+    <title data-zh="我的 · HFI Course Guide">My Account · HFI Course Guide</title>
+    <script type="module" crossorigin src="./assets/me-ej3c9vJ1.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/theme-BlWz6Akv.js">
+    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-DFnWG4WG.js">
     <link rel="modulepreload" crossorigin href="./assets/supabaseClient-D9S_1pUb.js">
-    <link rel="modulepreload" crossorigin href="./assets/avatarEditor-CCHTGG83.js">
-    <link rel="modulepreload" crossorigin href="./assets/reviewRules-DXTvbMEd.js">
-    <link rel="stylesheet" crossorigin href="./assets/theme-CV2N88Na.css">
+    <link rel="modulepreload" crossorigin href="./assets/avatarEditor-Cf18Hizf.js">
+    <link rel="modulepreload" crossorigin href="./assets/reviewRules-D7IwGEu1.js">
+    <link rel="stylesheet" crossorigin href="./assets/theme-jVUontJD.css">
   
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" href="./icons/icon-192.png" />
@@ -38,21 +38,28 @@
   <body>
     <div class="app">
       <header class="app-bar app-bar-with-tools">
-        <div class="theme-switch" role="group" aria-label="Light or dark mode">
-          <button type="button" data-theme-choice="auto" aria-pressed="false">Auto</button>
-          <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
-          <button type="button" data-theme-choice="dark" aria-pressed="false">Dark</button>
+        <div class="theme-switch" role="group" aria-label="Light or dark mode" data-zh-label="浅色或深色模式">
+          <button type="button" data-theme-choice="auto" aria-pressed="false" data-zh="自动">Auto</button>
+          <button type="button" data-theme-choice="light" aria-pressed="false" data-zh="浅色">Light</button>
+          <button type="button" data-theme-choice="dark" aria-pressed="false" data-zh="深色">Dark</button>
         </div>
-        <h1>Me</h1>
+        <h1 data-zh="我的">Me</h1>
       </header>
       <main>
-        <section id="account" aria-live="polite"><p class="muted">Loading…</p></section>
+        <div class="language-setting">
+          <span id="language-label">Language · 语言</span>
+          <div class="language-switch" role="group" aria-labelledby="language-label">
+            <button type="button" data-app-language="en" aria-pressed="false">English</button>
+            <button type="button" data-app-language="zh" aria-pressed="false" lang="zh-CN">中文</button>
+          </div>
+        </div>
+        <section id="account" aria-live="polite"><p class="muted" data-zh="正在加载…">Loading…</p></section>
         <a class="guide-link" href="./guide.html">
           <span lang="zh-CN">App 使用指南</span>
           <span class="muted">›</span>
         </a>
       </main>
-      <nav class="tab-bar" aria-label="Pages" data-current="me"></nav>
+      <nav class="tab-bar" aria-label="Pages" data-zh-label="页面" data-current="me"></nav>
     </div>
   </body>
 </html>

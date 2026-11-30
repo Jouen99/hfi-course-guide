@@ -4,15 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#ee7623" />
-    <title>Add a Review · HFI Course Guide</title>
-    <script type="module" crossorigin src="./assets/review-BAAMdjGc.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/theme-CYhraxLW.js">
-    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-4oJ9v6qk.js">
+    <title data-zh="写评价 · HFI Course Guide">Add a Review · HFI Course Guide</title>
+    <script type="module" crossorigin src="./assets/review-8ZsEbO3p.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/theme-BlWz6Akv.js">
+    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-DFnWG4WG.js">
     <link rel="modulepreload" crossorigin href="./assets/supabaseClient-D9S_1pUb.js">
     <link rel="modulepreload" crossorigin href="./assets/hfi-courses-DNy5XWoC.js">
-    <link rel="modulepreload" crossorigin href="./assets/reviewRules-DXTvbMEd.js">
+    <link rel="modulepreload" crossorigin href="./assets/reviewRules-D7IwGEu1.js">
     <link rel="modulepreload" crossorigin href="./assets/teachers-DD-qGWv9.js">
-    <link rel="stylesheet" crossorigin href="./assets/theme-CV2N88Na.css">
+    <link rel="stylesheet" crossorigin href="./assets/theme-jVUontJD.css">
   
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" href="./icons/icon-192.png" />
@@ -39,23 +39,23 @@
   <body>
     <div class="app">
       <header class="app-bar">
-        <a class="back-link" href="./me.html">‹ Me</a>
-        <h1>Add a review</h1>
-        <p class="app-bar-subtitle">Your review is anonymous. Each account can review each course once.</p>
+        <a class="back-link" href="./me.html" data-zh="‹ 我的">‹ Me</a>
+        <h1 data-zh="写评价">Add a review</h1>
+        <p class="app-bar-subtitle" data-zh="评价是匿名的。每个账号每门课只能评价一次。">Your review is anonymous. Each account can review each course once.</p>
       </header>
       <main>
         <section id="review-status" aria-live="polite"></section>
         <form id="review-form" class="quiz" novalidate hidden>
           <label class="quiz-question">
-            <span class="question-label">Course</span>
+            <span class="question-label" data-zh="课程">Course</span>
             <select name="course" required>
-              <option value="">Choose a course…</option>
+              <option value="" data-zh="选择课程…">Choose a course…</option>
             </select>
             <span class="field-error" data-error-for="course"></span>
           </label>
 
           <fieldset class="quiz-question">
-            <legend class="question-label">Year you took it</legend>
+            <legend class="question-label" data-zh="上这门课时的年级">Year you took it</legend>
               <div class="choices">
                 <label><input type="radio" name="yearTaken" value="Y9" required /> Y9</label>
                 <label><input type="radio" name="yearTaken" value="Y10" /> Y10</label>
@@ -66,23 +66,23 @@
           </fieldset>
 
           <label class="quiz-question">
-            <span class="question-label">Teacher</span>
+            <span class="question-label" data-zh="老师">Teacher</span>
             <select name="teacherChoice" required>
-              <option value="">Choose the course first…</option>
+              <option value="" data-zh="请先选择课程…">Choose the course first…</option>
             </select>
-            <input name="teacherOther" type="text" autocomplete="off" placeholder="Teacher's English name" hidden />
+            <input name="teacherOther" type="text" autocomplete="off" placeholder="Teacher's English name" data-zh-placeholder="老师的英文名" hidden />
             <span class="field-error" data-error-for="teacher"></span>
           </label>
 
           <label class="quiz-question">
-            <span class="question-label">Final grade (out of 100)</span>
+            <span class="question-label" data-zh="期末成绩（满分 100）">Final grade (out of 100)</span>
             <input name="score" type="number" inputmode="decimal" min="0" max="100" step="0.5" required />
-            <span class="field-hint">Only used for averages. Your grade is never shown on its own.</span>
+            <span class="field-hint" data-zh="只用来算平均分，你的成绩永远不会单独显示。">Only used for averages. Your grade is never shown on its own.</span>
             <span class="field-error" data-error-for="score"></span>
           </label>
 
           <fieldset class="quiz-question">
-            <legend class="question-label">Difficulty (1 = very easy, 5 = very hard)</legend>
+            <legend class="question-label" data-zh="难度（1 = 很简单，5 = 很难）">Difficulty (1 = very easy, 5 = very hard)</legend>
               <div class="choices choices-five">
                 <label><input type="radio" name="difficulty" value="1" required /> 1</label>
                 <label><input type="radio" name="difficulty" value="2" /> 2</label>
@@ -94,7 +94,7 @@
           </fieldset>
 
           <fieldset class="quiz-question">
-            <legend class="question-label">Overall rating (out of 5)</legend>
+            <legend class="question-label" data-zh="总体评分（满分 5）">Overall rating (out of 5)</legend>
               <div class="choices choices-five">
                 <label><input type="radio" name="rating" value="1" required /> ★ 1</label>
                 <label><input type="radio" name="rating" value="2" /> ★ 2</label>
@@ -106,17 +106,17 @@
           </fieldset>
 
           <label class="quiz-question">
-            <span class="question-label">Your review (optional)</span>
+            <span class="question-label" data-zh="你的评价（可不填）">Your review (optional)</span>
             <textarea name="reviewText" rows="5" maxlength="2000"
-              placeholder="Be specific: workload, tests, what helped you. Reviews are checked before they appear."></textarea>
+              placeholder="Be specific: workload, tests, what helped you. Reviews are checked before they appear." data-zh-placeholder="写具体一点：作业量、考试、什么对你有帮助。评价审核后才会显示。"></textarea>
             <span class="field-error" data-error-for="reviewText"></span>
           </label>
 
           <p class="form-error" id="submit-error" role="alert"></p>
-          <button type="submit">Submit review</button>
+          <button type="submit" data-zh="提交评价">Submit review</button>
         </form>
       </main>
-      <nav class="tab-bar" aria-label="Pages" data-current="me"></nav>
+      <nav class="tab-bar" aria-label="Pages" data-zh-label="页面" data-current="me"></nav>
     </div>
   </body>
 </html>

@@ -5,16 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#ee7623" />
     <title>HFI Course Guide</title>
-    <script type="module" crossorigin src="./assets/results-D2Lr4As4.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/theme-CYhraxLW.js">
-    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-4oJ9v6qk.js">
+    <script type="module" crossorigin src="./assets/results-D44xzvXy.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/theme-BlWz6Akv.js">
+    <link rel="modulepreload" crossorigin href="./assets/courseDisplay-DFnWG4WG.js">
     <link rel="modulepreload" crossorigin href="./assets/compare-B7QgSJRy.js">
     <link rel="modulepreload" crossorigin href="./assets/supabaseClient-D9S_1pUb.js">
-    <link rel="modulepreload" crossorigin href="./assets/avatarEditor-CCHTGG83.js">
+    <link rel="modulepreload" crossorigin href="./assets/avatarEditor-Cf18Hizf.js">
     <link rel="modulepreload" crossorigin href="./assets/hfi-courses-DNy5XWoC.js">
-    <link rel="modulepreload" crossorigin href="./assets/surveyData-NcbpeNe6.js">
-    <link rel="modulepreload" crossorigin href="./assets/reviewFooter-LBUODdTz.js">
-    <link rel="stylesheet" crossorigin href="./assets/theme-CV2N88Na.css">
+    <link rel="modulepreload" crossorigin href="./assets/surveyData-DI7dJ0G9.js">
+    <link rel="modulepreload" crossorigin href="./assets/reviewFooter-C_898ctY.js">
+    <link rel="stylesheet" crossorigin href="./assets/theme-jVUontJD.css">
   
     <link rel="manifest" href="./manifest.webmanifest" />
     <link rel="icon" type="image/png" href="./icons/icon-192.png" />
@@ -43,39 +43,39 @@
       <section class="welcome-card" id="welcome-card" aria-label="Welcome">
         <header class="app-bar app-bar-on-photo">
           <p class="app-name">HFI Course Guide</p>
-          <h1>Course Results</h1>
-          <p class="app-bar-subtitle">Average grades, difficulty, and ratings from an anonymous HFI student survey.</p>
+          <h1 data-zh="课程数据">Course Results</h1>
+          <p class="app-bar-subtitle" data-zh="来自 HFI 同学匿名问卷的平均成绩、难度和评分。">Average grades, difficulty, and ratings from an anonymous HFI student survey.</p>
         </header>
-        <div class="welcome-photo" role="img" aria-label="A photo of HFI taken by a student"></div>
+        <div class="welcome-photo" role="img" aria-label="A photo of HFI taken by a student" data-zh-label="同学拍的 HFI 照片"></div>
         <div class="welcome-text">
           <p class="welcome-greeting" id="welcome-greeting"></p>
-          <p class="welcome-name" id="welcome-name">HFI student</p>
+          <p class="welcome-name" id="welcome-name" data-zh="HFI 同学">HFI student</p>
         </div>
         <p class="photo-credit" id="photo-credit"></p>
       </section>
       <main class="main-wide home-main">
         <label class="search-control">
-          <span class="visually-hidden">Search courses</span>
-          <input id="course-search" type="search" placeholder="Search courses, e.g. calc" autocomplete="off" />
+          <span class="visually-hidden" data-zh="搜索课程">Search courses</span>
+          <input id="course-search" type="search" placeholder="Search courses, e.g. calc" data-zh-placeholder="搜索课程，例如 calc" autocomplete="off" />
         </label>
-        <div class="view-switch" role="group" aria-label="How to show courses">
+        <div class="view-switch" role="group" aria-label="How to show courses" data-zh-label="课程显示方式">
           <button type="button" data-view="chart" aria-pressed="true">
             <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="7" cy="15" r="3" /><circle cx="15" cy="8" r="4" /><circle cx="18" cy="17" r="2" /></svg>
-            Compare chart
+            <span data-zh="对比图">Compare chart</span>
           </button>
           <button type="button" data-view="list" aria-pressed="false">
             <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" /></svg>
-            Course list
+            <span data-zh="课程列表">Course list</span>
           </button>
         </div>
         <label class="sort-control">
-          Sort by
+          <span data-zh="排序">Sort by</span>
           <select id="sort-select"></select>
         </label>
         <div id="course-map"></div>
         <ul id="course-list" class="course-list" hidden></ul>
       </main>
-      <nav class="tab-bar" aria-label="Pages" data-current="courses"></nav>
+      <nav class="tab-bar" aria-label="Pages" data-zh-label="页面" data-current="courses"></nav>
     </div>
   </body>
 </html>
