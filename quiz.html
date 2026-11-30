@@ -5,11 +5,19 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
     <meta name="theme-color" content="#ee7623" />
     <title>Interest Quiz · HFI Course Guide</title>
-    <script type="module" crossorigin src="./assets/quiz-1KHMHH5H.js"></script>
-    <link rel="modulepreload" crossorigin href="./assets/theme-BFCKU-rd.js">
+    <script type="module" crossorigin src="./assets/quiz-BIexPE2j.js"></script>
+    <link rel="modulepreload" crossorigin href="./assets/theme-CYhraxLW.js">
     <link rel="modulepreload" crossorigin href="./assets/courseDisplay-4oJ9v6qk.js">
-    <link rel="stylesheet" crossorigin href="./assets/theme-OBrdgLbH.css">
-  <script>// Added to every page's <head> by vite.config.ts, so the page is drawn in the right theme from
+    <link rel="stylesheet" crossorigin href="./assets/theme-CV2N88Na.css">
+  
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="HFI Guide" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>// Added to every page's <head> by vite.config.ts, so the page is drawn in the right theme from
 // the start instead of flashing light first. Keep in step with resolveTheme() in theme.ts.
 (function () {
   var choice = "auto";
@@ -26,7 +34,11 @@
   </head>
   <body>
     <div class="app">
-      <header class="app-bar">
+      <header class="app-bar app-bar-with-tools">
+        <div class="theme-switch" role="group" aria-label="Quiz language">
+          <button type="button" data-quiz-language="en" aria-pressed="true">EN</button>
+          <button type="button" data-quiz-language="zh" aria-pressed="false" lang="zh-CN">中文</button>
+        </div>
         <a class="back-link" href="./recommend.html">‹ Recommender</a>
         <h1>Not sure what to study?</h1>
         <p class="app-bar-subtitle">Rate a few everyday activities to find majors that match what you enjoy.</p>
