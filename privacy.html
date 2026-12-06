@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#ee7623" />
+    <title data-zh="隐私说明 · HFI Course Guide">Privacy · HFI Course Guide</title>
+    <script type="module" crossorigin src="./assets/theme-Nkur7exj.js"></script>
+    <script type="module" crossorigin src="./assets/guidePage-TyQE2CNH.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/theme-Cp4EdJhZ.css">
+  
+    <link rel="manifest" href="./manifest.webmanifest" />
+    <link rel="icon" type="image/png" href="./icons/icon-192.png" />
+    <link rel="apple-touch-icon" href="./icons/apple-touch-icon.png" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="HFI Guide" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <script>// Added to every page's <head> by vite.config.ts, so the page is drawn in the right theme from
+// the start instead of flashing light first. Keep in step with resolveTheme() in theme.ts.
+(function () {
+  var choice = "auto";
+  try {
+    choice = localStorage.getItem("hfi-theme") || "auto";
+  } catch (error) {
+    // Storage can be blocked; automatic is fine.
+  }
+  var hour = new Date().getHours();
+  var dark = choice === "dark" || (choice === "auto" && (hour >= 19 || hour < 7));
+  document.documentElement.dataset.theme = dark ? "dark" : "light";
+})();
+</script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-bar">
+        <a class="back-link" href="./me.html">‹ Me</a>
+        <h1 data-zh="隐私说明">Privacy</h1>
+        <p class="app-bar-subtitle" data-zh="这个 app 存了什么、谁能看到。">What this app keeps, and who can see it.</p>
+      </header>
+      <main class="guide privacy">
+        <p class="privacy-promise" data-zh="评价是匿名的：评价里不记录是谁写的，连审核评价的管理员也看不到作者。">
+          Reviews are anonymous: a review doesn't record who wrote it, so even the admin who checks
+          reviews can't see the author.
+        </p>
+
+        <section class="guide-section">
+          <h2 data-zh="你的评价">Your reviews</h2>
+          <ul>
+            <li data-zh="存下来的是：课程、年级、老师、分数、难度、评分、你写的文字，以及提交时间。">
+              Kept: the course, your year, the teacher, your score, difficulty, rating, what you
+              wrote, and when you sent it.
+            </li>
+            <li data-zh="App 只显示每门课的平均值，不会显示任何一个人的分数。文字评价审核通过后才会显示。">
+              The app shows only each course's averages, never one person's score. Written reviews
+              appear only after they are approved.
+            </li>
+            <li data-zh="「谁评过哪门课」单独存放，只用来保证每人每门课只评一次，不和评价内容放在一起。">
+              Which courses you reviewed is kept separately, only so each person reviews a course
+              once. It isn't stored with what you wrote.
+            </li>
+            <li data-zh="问卷星问卷里的评价也是匿名的，没有姓名或邮箱。">
+              Reviews from the 问卷星 survey are anonymous too, with no names or emails.
+            </li>
+          </ul>
+        </section>
+
+        <section class="guide-section">
+          <h2 data-zh="你的账号">Your account</h2>
+          <ul>
+            <li data-zh="登录时用的邮箱只用来登录、确认你是 HFI 同学或毕业生。不会显示给任何人，也不会用来给你发别的邮件。">
+              Your sign-in email is used only to sign you in and check that you are an HFI student
+              or graduate. It is never shown to anyone or used to send you other email.
+            </li>
+            <li data-zh="在「我的」里设置的名字，只出现在你自己的首页问候里。">
+              The name you set on Me appears only in your own greeting on the home page.
+            </li>
+            <li data-zh="账号和评价存在 Supabase，一个数据库服务。">
+              Accounts and reviews are stored with Supabase, a database service.
+            </li>
+          </ul>
+        </section>
+
+        <section class="guide-section">
+          <h2 data-zh="你上传的照片">Photos you send</h2>
+          <ul>
+            <li data-zh="照片审核通过后，所有人都能在首页看到，以及你填写的拍摄者署名（可不填）。">
+              Approved photos are shown to everyone on the home page, with the photographer's name if
+              you gave one (it's optional).
+            </li>
+            <li data-zh="App 会记下是哪个账号上传的，用来处理问题照片，但不会显示出来。">
+              The app notes which account sent a photo, to deal with problem photos, but never shows
+              it.
+            </li>
+          </ul>
+        </section>
+
+        <section class="guide-section">
+          <h2 data-zh="只存在你手机上的">Kept only on your phone</h2>
+          <ul>
+            <li data-zh="语言、深色模式、提示是否关过，只存在你自己的浏览器里，不会上传。">
+              Your language, light or dark mode, and which notes you closed stay in your own browser
+              and are never uploaded.
+            </li>
+            <li data-zh="App 没有统计、广告或任何追踪。">
+              The app has no analytics, ads, or tracking of any kind.
+            </li>
+          </ul>
+        </section>
+
+        <section class="guide-section">
+          <h2 data-zh="想删除数据？">Want something removed?</h2>
+          <ul>
+            <li data-zh="联系做这个 app 的 Jouen，可以删除你的账号或你上传的照片。">
+              Ask Jouen, who made this app, to delete your account or a photo you sent.
+            </li>
+            <li data-zh="因为评价不记录作者，提交后就找不到是哪一条，所以没法修改或删除，提交前请检查一下。">
+              Because reviews don't record who wrote them, nobody can find which one is yours after
+              you send it, so it can't be changed or deleted. Please check it before you submit.
+            </li>
+          </ul>
+        </section>
+      </main>
+      <nav class="tab-bar" aria-label="Pages" data-zh-label="页面" data-current="me"></nav>
+    </div>
+  </body>
+</html>
