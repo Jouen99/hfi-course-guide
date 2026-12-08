@@ -1,0 +1,1 @@
+import{a as e}from"./theme-BYX6Pl-V.js";function t(e){return typeof e==`string`?e.trim().slice(0,20):``}function n(n){return t(n)||e(`Add your name`,`添加名字`)}export{t as n,n as t};
